@@ -159,7 +159,7 @@ catalog:
   ora: ^8.2.0
   pinia: ^3.0.4
   pinia-plugin-persistedstate: ^4.7.1
-  pkg-types: ^2.3.0
+  pkg-types: ^2.3.1
   playwright: ^1.58.2
   postcss: ^8.5.6
   postcss-antd-fixes: ^0.2.0
