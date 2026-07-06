@@ -199,8 +199,8 @@ catalogs:
       specifier: ^0.36.3
       version: 0.36.3
     cac:
-      specifier: ^6.7.14
-      version: 6.7.14
+      specifier: ^7.0.0
+      version: 7.0.0
     camunda-bpmn-moddle:
       specifier: ^7.0.1
       version: 7.0.1
@@ -2222,7 +2222,7 @@ importers:
         version: link:../../internal/node-utils
       cac:
         specifier: 'catalog:'
-        version: 6.7.14
+        version: 7.0.0
 
   scripts/vsh:
     dependencies:
@@ -2231,7 +2231,7 @@ importers:
         version: link:../../internal/node-utils
       cac:
         specifier: 'catalog:'
-        version: 6.7.14
+        version: 7.0.0
       circular-dependency-scanner:
         specifier: 'catalog:'
         version: 2.3.0
@@ -6303,6 +6303,10 @@ packages:
   cac@6.7.14:
     resolution: {integrity: sha512-b6Ilus+c3RrdDk+JhLKUAQfzzgLEPy6wcXqS7f/xe1EETvsDP6GORG7SFuOs6cID5YkqchW/LXZbX5bc8j7ZcQ==}
     engines: {node: '>=8'}
+
+  cac@7.0.0:
+    resolution: {integrity: sha512-tixWYgm5ZoOD+3g6UTea91eow5z6AAHaho3g0V9CNSNb45gM8SmflpAc+GRd1InC4AqN/07Unrgp56Y94N9hJQ==}
+    engines: {node: '>=20.19.0'}
 
   cacache@20.0.3:
     resolution: {integrity: sha512-3pUp4e8hv07k1QlijZu6Kn7c9+ZpWWk4j3F8N3xPuCExULobqJydKYOTj1FTq58srkJsXvO7LbGAH4C0ZU3WGw==}
@@ -16965,6 +16969,8 @@ snapshots:
       magicast: 0.5.2
 
   cac@6.7.14: {}
+
+  cac@7.0.0: {}
 
   cacache@20.0.3:
     dependencies:
