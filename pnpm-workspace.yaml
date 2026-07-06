@@ -46,7 +46,7 @@ catalog:
   '@nolebase/vitepress-plugin-git-changelog': ^2.18.2
   '@playwright/test': ^1.58.2
   '@pnpm/workspace.read-manifest': ^1000.2.10
-  '@stylistic/stylelint-plugin': ^4.0.1
+  '@stylistic/stylelint-plugin': ^5.2.1
   '@tailwindcss/nesting': 0.0.0-insiders.565cd3e
   '@tailwindcss/typography': ^0.5.19
   '@tanstack/vue-store': ^0.8.0
